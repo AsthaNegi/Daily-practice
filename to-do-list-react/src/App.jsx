@@ -1,15 +1,16 @@
-
-import './App.css'
-import ToDoList from './components/ToDoList'
+import { useState } from 'react'
+import reactLogo from './assets/react.svg'
+import viteLogo from './assets/vite.svg'
+import heroImg from './assets/hero.png'
+import './App.css';
+import ToDo from './ToDo';
 
 function App() {
- 
-
-  return (
-    <div div className="app">
-          <ToDoList/>
-    </div>
-  )
+  return(
+    <>
+     <ToDo/>
+    </>
+  );
 }
 
 export default App
