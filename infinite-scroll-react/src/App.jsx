@@ -1,10 +1,10 @@
 import './App.css';
-import InfiniteScroll from './components/InfiniteScroll';
+import InfiniteScroll2 from './components/InfiniteScroll2';
 
 function App() {
   return (
     <> 
-       <InfiniteScroll/>
+       <InfiniteScroll2/>
     </>
   )
 }
